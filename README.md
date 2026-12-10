@@ -67,7 +67,7 @@ cd ~/ros2_ws/src/
 
 ### 2. Clone this repo
 ```bash
-git clone --recurse-submodules https://github.com/tzf230201/unitree-go2w-autonomous-carrier.git
+git clone --recurse-submodules https://github.com/tzf230201/go2w.git
 ```
 
 ### 3. Check out ROS 2 branch for LIO-SAM

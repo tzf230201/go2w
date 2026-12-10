@@ -101,7 +101,7 @@ this is optional now.
 ```bash
 cd ~/ros2_ws
 colcon build --packages-select go2w_communication --symlink-install
-bash src/unitree-go2w-autonomous-carrier/go2w_communication/scripts/fix_shebang.sh
+bash src/go2w/go2w_communication/scripts/fix_shebang.sh
 ```
 
 `fix_shebang.sh` rewrites the `#!/usr/bin/python3` shebang in the installed
